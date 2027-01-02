@@ -61,9 +61,9 @@ body::before{top:0;height:110px;background:linear-gradient(#060606,#06060600)}bo
 .plain #plain{position:fixed;inset:64px 0 28px;display:flex;gap:28px;overflow-x:auto;padding:0 28px;scroll-snap-type:x mandatory}
 .plain #plain img{height:100%;scroll-snap-align:center}
 #rolls i{font-style:normal}#rolls button{white-space:nowrap}
-#who{display:flex;align-items:center}#who>*{flex:none}.work header button:not([aria-pressed=true]){opacity:.7}body.work::before{background:linear-gradient(#060606f2,#060606c0 60%,#06060600)}#who h1{margin-right:14px}#cases{display:none}#cases button{white-space:nowrap}#next{display:block;text-align:left;place-items:start;padding:0 28px;height:auto;opacity:1;margin:92px 0 120px}#next span{display:block;opacity:.5}#next b{font-weight:500;font-size:26px;line-height:1.08;letter-spacing:-.02em}
+#who{display:flex;align-items:center}#who>*{flex:none}.work header button:not([aria-pressed=true]){opacity:.7}body.work::before{background:linear-gradient(#060606f2,#060606c0 60%,#06060600)}#cases{display:none}#cases button{white-space:nowrap}#next{display:block;text-align:left;place-items:start;padding:0 28px;height:auto;opacity:1;margin:92px 0 120px}#next span{display:block;opacity:.5}#next b{font-weight:500;font-size:26px;line-height:1.08;letter-spacing:-.02em}
 #work{position:fixed;inset:0;z-index:0;overflow-y:auto;background:#060606;outline:0}
-.work header nav,.work #rolls,.work footer,.work #info,.work #snap,.work #tape,.work canvas{display:none}.work #cases{display:flex}.work::before{opacity:1}body.work::after{opacity:0!important}
+.work header nav,.work #rolls,.work footer,.work #info,.work #snap,.work #tape,.work canvas{display:none}.work #cases{display:flex}.work::before{opacity:1}body.work::after,body.about::after{opacity:0!important}
 #work img{display:block;width:100%;height:100%;object-fit:cover;cursor:zoom-in}
 #veil{position:fixed;inset:0;z-index:1;background:#060606;opacity:0;visibility:hidden;transition:opacity .42s ease-out,visibility 0s .42s}#veil.on{opacity:1;visibility:visible;transition:opacity .28s ease-in}
 #set figure{opacity:0;transform:translateY(36px);transition:opacity .9s,transform 1.1s cubic-bezier(.2,.8,.2,1)}#set figure.in{opacity:1;transform:none}#set .half+.half{transition-delay:.09s}
@@ -73,9 +73,9 @@ header nav,#rolls{transition:opacity .6s}.opening header nav,.opening #rolls,.op
 #over{display:grid;grid-template-columns:1fr 1fr;gap:44px 28px;padding:84px 28px 92px}#over button{display:block;place-items:normal;height:auto;padding:0;opacity:1!important;text-align:left}#over button.wide{grid-column:1/-1}#over .wide figure{aspect-ratio:21/9}
 #over figure{aspect-ratio:3/2;overflow:hidden;opacity:0;transform:translateY(24px);transition:opacity .9s,transform 1.1s cubic-bezier(.2,.8,.2,1)}#over figure.in{opacity:1;transform:none}#over img{cursor:pointer!important;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}#over button:hover img{transform:scale(1.025)}
 #over p{display:flex;justify-content:space-between;gap:16px;padding-top:10px;text-transform:uppercase}#over i{font-style:normal;opacity:.5;font-variant-numeric:tabular-nums}body.over #cases{display:none}body.over::before{height:84px!important}
-#name,.work header #name{opacity:1;padding:0}
+#who{margin-left:-10px}
 #about{position:fixed;inset:0;z-index:1;background:#060606;outline:0;display:flex;flex-direction:column;justify-content:flex-end;gap:44px;padding:120px 28px 26px;overflow-y:auto;transition:opacity .42s ease-out,visibility 0s .42s;opacity:0;visibility:hidden}.about #about{opacity:1;visibility:visible;transition:opacity .28s ease-in}#about[hidden]{display:none}
-#about p{font-size:26px;line-height:1.2;letter-spacing:-.02em;max-width:22em;text-wrap:balance}#about dt{opacity:.5}#about a{display:inline-block;padding:13px 0;margin:-13px 0;color:inherit;text-decoration:underline;text-decoration-color:#ffffff59;text-underline-offset:4px;transition:text-decoration-color .25s}#about a:hover{text-decoration-color:currentColor}#about a:focus-visible{outline:1px solid #fff;outline-offset:4px}
+#about h1,#about p{font-size:26px;line-height:1.2;letter-spacing:-.02em;max-width:22em;text-wrap:balance}#about p{opacity:.6}#about dt{opacity:.5}#about a{display:inline-block;padding:13px 0;margin:-13px 0;color:inherit;text-decoration:underline;text-decoration-color:#ffffff59;text-underline-offset:4px;transition:text-decoration-color .25s}#about a:hover{text-decoration-color:currentColor}#about a:focus-visible{outline:1px solid #fff;outline-offset:4px}
 .about header nav,.about #rolls,body.about #cases,.about footer,.about #info,.about #snap{visibility:hidden}
 #edit{display:none}.can-edit #edit{display:grid}
 #work figure{margin:0;background:#0d0d0d}
@@ -93,7 +93,7 @@ header{padding:0 18px;grid-template-rows:52px 36px}#rolls i{display:none}#rolls,
 footer{padding:0 18px 8px;height:84px;grid-template-columns:1fr auto;gap:0 16px}#bar{grid-column:1/-1;grid-row:2;height:40px}
 header nav{position:fixed;left:8px;right:8px;bottom:2px;margin:0;justify-content:space-between}footer{bottom:44px}#snap{bottom:124px}#snap button{min-width:42px}
 body::before{height:112px}body:not(.play):not(.full)::before,body:not(.play):not(.full)::after{opacity:1}
-#who{grid-area:1/1/2/3}#who h1{margin-right:10px}#rolls button{padding:0 8px 0 10px}#next{padding:0 18px;margin:64px 0 96px}
+#who{grid-area:1/1/2/3}#rolls button{padding:0 8px 0 10px}#next{padding:0 18px;margin:64px 0 96px}
 #cover h2{left:18px;bottom:20px}#about{padding:110px 18px 20px;gap:36px}#over{grid-template-columns:1fr;gap:28px;padding:64px 18px 64px}#over .wide figure{aspect-ratio:3/2}body.over::before{height:58px!important}#facts{grid-template-columns:1fr 1fr;gap:18px;padding:18px 18px 64px}#set{gap:10px;padding:0 0 10px}#set .bleed{margin:0}#set .mid{grid-column:1/-1;margin:54px 18px}
 #info h2{margin-bottom:14px}#info dl div{padding:6px 0}#sw{height:20px;margin-top:10px}}
 @media(max-height:700px){#sw{display:none}}
@@ -120,14 +120,14 @@ body::before{height:112px}body:not(.play):not(.full)::before,body:not(.play):not
 <g fill="#b9b4ab" font-size="15"><text x="282" y="472"></text><text x="490" y="472" text-anchor="middle"></text><text x="698" y="472" text-anchor="end"></text></g>
 </svg>
 <header>
-<div id="who"><h1><button id="name">Peiyu</button></h1><button id="s-gr" aria-pressed="true">Travel</button><button id="s-work" aria-pressed="false">Work</button><button id="s-shows" aria-pressed="false">Exhibitions</button><button id="s-about" aria-pressed="false">About</button></div>
+<div id="who"><button id="s-about" aria-pressed="false">About</button><button id="s-gr" aria-pressed="true">Travel</button><button id="s-work" aria-pressed="false">Work</button><button id="s-shows" aria-pressed="false">Exhibitions</button></div>
 <div id="rolls" role="group" aria-label="Roll"></div>
 <div id="cases" role="group" aria-label="Project"></div>
 <nav aria-label="View"><button id="sound" aria-pressed="true">Sound on</button><button id="v-index" aria-pressed="true">Index</button><button id="v-reel" aria-pressed="false">Film</button><button id="v-room" aria-pressed="false">Room</button><button id="v-play" aria-pressed="false">Play</button></nav>
 </header>
 <div id="opening" hidden><img alt=""></div>
 <div id="veil"></div>
-<section id="about" aria-label="About" tabindex="-1" hidden><p></p><dl><dt>Email</dt><dd><a></a></dd></dl></section>
+<section id="about" aria-label="About" tabindex="-1" hidden><div><h1 id="name">Peiyu</h1><p></p></div><dl><dt>Email</dt><dd><a></a></dd></dl></section>
 <main id="work" tabindex="-1" hidden></main>
 <div id="look" role="dialog" aria-label="Photograph" tabindex="-1" hidden><img alt=""><p></p></div>
 <section id="info" aria-live="polite"><h2></h2><dl><div><dt>Frame</dt><dd></dd></div><div><dt>File</dt><dd></dd></div><div><dt>Date</dt><dd></dd></div><div><dt>Camera</dt><dd>Ricoh GR IIIx</dd></div><div id="crop"><dt>Crop</dt><dd></dd></div></dl><div id="sw"></div></section>
@@ -807,14 +807,14 @@ const goTo = name => { const was = body.classList.contains('about'); if (was) ab
 $('s-gr').onclick = () => goTo(null); $('s-work').onclick = () => goTo('work'); $('s-shows').onclick = () => goTo('shows');
 
 // ── About: one sentence and an address over the black. It leaves the page under it as it was. Without a sentence or an address there is no About.
-const info = $('about'), tell = () => { const s = CONTENT.site || {}, a = info.querySelector('a'); info.firstChild.textContent = s.about || ''; a.textContent = s.email || ''; a.href = 'mailto:' + (s.email || ''); info.lastChild.hidden = !s.email; $('s-about').hidden = !(s.about || s.email); $('name').disabled = $('s-about').hidden; };
+const info = $('about'), tell = () => { const s = CONTENT.site || {}, a = info.querySelector('a'); info.querySelector('p').textContent = s.about || ''; a.textContent = s.email || ''; a.href = 'mailto:' + (s.email || ''); info.lastChild.hidden = !s.email; $('s-about').hidden = !(s.about || s.email); };
 function about(on, moving) {
   if (on && body.classList.contains('play')) $('v-index').click();
   body.classList.toggle('about', on); work.inert = $('gl').inert = on; $('s-about').setAttribute('aria-pressed', on);
   if (on) { info.hidden = false; ['s-gr', 's-work', 's-shows'].forEach(i => $(i).setAttribute('aria-pressed', false)); info.offsetWidth; info.focus(); } else { markSection(aim.split('/')[0] || null); if (!moving) (here ? work : $('gl')).focus({ preventScroll: true }); }
   if (!moving) address();
 }
-$('name').onclick = $('s-about').onclick = () => about(!body.classList.contains('about'));
+$('s-about').onclick = () => about(!body.classList.contains('about'));
 addEventListener('keydown', e => { if (e.key === 'Escape' && body.classList.contains('about') && !body.classList.contains('admin')) { e.stopImmediatePropagation(); about(false); } });
 addEventListener('site-content', () => { if (body.classList.contains('about')) about(false); tell(); }); tell();
 if (location.hash.startsWith('#/')) follow();
